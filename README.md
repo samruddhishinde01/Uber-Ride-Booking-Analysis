@@ -168,7 +168,7 @@ Interactive slicers are also provided for filtering the dashboard.
 
 ## Dashboard Preview
 ![Uber Booking Overview](screenshots/dashboard_page_1.png)
-![Uber cancellation & customer insights](uber2_dashboard.png)
+![Uber cancellation & customer insights](screenshots/dashboard_page_2.png)
 
 ## Key Insights
 
